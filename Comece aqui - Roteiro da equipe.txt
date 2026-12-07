@@ -1,0 +1,21 @@
+Study-a-thon RWE Brasil 2026
+Roteiro de execução da equipe
+Equipe atual — Zuleica, Laércio e Karen
+
+ANTES DA ABERTURA
+• Zuleica coordena a equipe, organiza o Drive e o edital e registra as decisões. Confere com Karen se o cadastro da equipe já foi enviado e quem ficará responsável pelo envio. O comunicado informa prazo de 04/12 às 18h e uma resposta por equipe.
+• Laércio abre o notebook no Google Colab, executa a célula de teste e confirma se o ambiente está pronto.
+• Karen confere os formulários e prazos, incluindo o desafio de engajamento, e organiza em Artigos as referências da BVS. Para cada estudo, registra título, link ou DOI, achado e relação com o possível recorte.
+
+APÓS A DIVULGAÇÃO DO ENUNCIADO
+1. Zuleica alinha com Laércio e Karen a pergunta PICOT, o recorte e as bases permitidas. Integra os resultados ao resumo científico e ao dashboard.
+2. Laércio faz a extração e verifica se os campos disponíveis sustentam a comparação. Se o piloto de arritmia se encaixar no desafio, testar internações do SIH/SUS de residentes em SP em 2019 com I48 como diagnóstico principal. Se o TabNet agrupar várias arritmias, usar os microdados para isolar I48. Registrar fonte, período, filtros e data da consulta. Salvar total e tabela por sexo e faixa etária em Bases e extrações.
+3. Karen seleciona os artigos que ajudem a justificar a população, os desfechos e as limitações. Laércio documenta a definição de cada variável. Zuleica reúne as dúvidas sobre a definição clínica e a interpretação dos resultados e leva à mentoria antes de ampliar a análise.
+4. Laércio e Zuleica usam o SIM se os óbitos forem pertinentes ao enunciado. Usar o mesmo território e período e manter separadas as definições de internações e óbitos. Integrar apenas os resultados agregados.
+
+FONTES E ENTREGAS
+Edital, itens 1.3 a 1.5 — uso de bases públicas disponibilizadas pelo DATASUS. Entregar análise com pergunta PICOT e resumo científico, mais dashboard ou retrato visual com narrativa de uma página.
+Cadastro da equipe — https://forms.cloud.microsoft/r/x8EyL5Cw1J
+Notebook — https://colab.research.google.com/drive/1P4U72wnHjVCQf0zdMCX46ppNpBLQV0LS
+SIH/SUS — https://datasus.saude.gov.br/acesso-a-informacao/morbidade-hospitalar-do-sus-sih-sus
+SIM — https://dadosabertos.saude.gov.br/dataset/sim

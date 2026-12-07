@@ -1,0 +1,17 @@
+﻿sexo,faixa_etaria,grupo,elegiveis,com_internacao,sem_internacao,percentual_com_internacao
+Feminino,18–49,com registro prévio de N18,36,13,23,36.11
+Feminino,18–49,sem registro prévio de N18,2637,494,2143,18.73
+Feminino,50–59,com registro prévio de N18,67,23,44,34.33
+Feminino,50–59,sem registro prévio de N18,3918,697,3221,17.79
+Feminino,60–69,com registro prévio de N18,114,43,71,37.72
+Feminino,60–69,sem registro prévio de N18,6100,1124,4976,18.43
+Feminino,70+,com registro prévio de N18,164,53,111,32.32
+Feminino,70+,sem registro prévio de N18,7280,1501,5779,20.62
+Masculino,18–49,com registro prévio de N18,45,18,27,40.0
+Masculino,18–49,sem registro prévio de N18,3348,560,2788,16.73
+Masculino,50–59,com registro prévio de N18,78,32,46,41.03
+Masculino,50–59,sem registro prévio de N18,5283,934,4349,17.68
+Masculino,60–69,com registro prévio de N18,135,47,88,34.81
+Masculino,60–69,sem registro prévio de N18,7576,1562,6014,20.62
+Masculino,70+,com registro prévio de N18,171,64,107,37.43
+Masculino,70+,sem registro prévio de N18,7197,1664,5533,23.12
